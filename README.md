@@ -9,6 +9,8 @@ through BrainFlow and controls a wheelchair through an Arduino, USB or HC-06
 Bluetooth, and two MCP4725 DACs. Its interface is built with PyQt5 and its EEG
 classifier uses scikit-learn's Random Forest.
 
+**Demonstration Video:** https://youtu.be/LP5r8gCfsjg
+
 ## Install and run
 
 Run these commands from the repository root with Python 3.11:
